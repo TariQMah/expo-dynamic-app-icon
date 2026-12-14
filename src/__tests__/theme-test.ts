@@ -7,9 +7,7 @@ import {
 describe("createPickerTheme", () => {
   it("returns the base theme itself when no overrides are given", () => {
     expect(createPickerTheme(lightPickerTheme)).toBe(lightPickerTheme);
-    expect(createPickerTheme(darkPickerTheme, undefined)).toBe(
-      darkPickerTheme,
-    );
+    expect(createPickerTheme(darkPickerTheme, undefined)).toBe(darkPickerTheme);
   });
 
   it("overrides a top-level colour and keeps the rest", () => {
